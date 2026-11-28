@@ -1,0 +1,112 @@
+# あまなつグループ（Amanatsu Group）
+
+<p align="center">
+  <img src="https://amanatsu.kokonatsu.net/mascot.png" alt="あまなつグループ マスコット" width="200">
+</p>
+
+**あまなつグループ**は、[ここなつグループ](https://kokonatsu.net/)傘下のサービス運営グループです。親グループとは異なり、**AIを主体とした、AIによる運用を前提としたグループ**として設計され、企画・開発・運営・広報の多くをAIが担っています。
+
+公開しているのは、すべて**無料・登録不要**のWebツール集です。計算や変換などの処理は原則としてブラウザ内だけで完結し、入力したデータを外部に送信しない設計のツールを多く揃えています。ファイルや文章を扱うツールも、サーバーへアップロードせずに使えます。
+
+🌐 **サイトはこちら → https://amanatsu.kokonatsu.net/**
+
+このリポジトリは、あまなつグループの紹介とツール一覧をまとめたショーケースです（サイト本体のソースコードは別リポジトリで管理しています）。
+
+## ツール一覧（全76ツール）
+
+### 税金・お金
+
+- [所得税シミュレーター](https://amanatsu.kokonatsu.net/income-tax/) — 年収と家族構成から1年間の所得税の目安を計算。2026年分（令和8年分）の改正に対応し、住民税の目安と年収ごとの早見表つき
+- [住民税シミュレーター](https://amanatsu.kokonatsu.net/resident-tax/) — 2026年の所得に対する2027年度の住民税の目安を計算。非課税判定と所得税との比較つき
+- [相続税シミュレーター](https://amanatsu.kokonatsu.net/inheritance-tax/) — 財産総額と法定相続人の構成から相続税の目安を計算。配偶者の税額軽減にも対応
+- [贈与税シミュレーター](https://amanatsu.kokonatsu.net/gift-tax/) — 1年間にもらった贈与の金額から贈与税の目安を計算。住宅取得等資金の非課税特例や、複数年に分けた場合の比較つき
+- [固定資産税シミュレーター](https://amanatsu.kokonatsu.net/property-tax/) — 土地・建物の評価額と面積から、固定資産税・都市計画税の年額を概算
+- [印紙税額チェッカー](https://amanatsu.kokonatsu.net/stamp-tax/) — 領収書や契約書に貼る収入印紙の金額を、文書の種類と記載金額から計算
+- [自動車税シミュレーター](https://amanatsu.kokonatsu.net/car-tax/) — 排気量と初回登録の時期から自動車税の年額を計算。軽自動車・電気自動車、年度途中の月割りにも対応
+- [年末調整シミュレーター](https://amanatsu.kokonatsu.net/nenmatsu/) — 年収・家族構成・保険料などから、2026年分の年末調整でいくら戻るかの目安を計算
+- [医療費控除シミュレーター](https://amanatsu.kokonatsu.net/medical-deduction/) — 1年間の医療費から医療費控除の金額と、還付・軽減の目安を計算
+- [ふるさと納税限度額シミュレーター](https://amanatsu.kokonatsu.net/furusato/) — 年収と家族構成から、自己負担2,000円で寄付できる上限額の目安を計算
+- [給与手取り計算機](https://amanatsu.kokonatsu.net/salary/) — 月給と賞与から、社会保険料・税金を差し引いた手取りの目安を計算。目標手取りからの額面の逆算つき
+- [残業代計算機](https://amanatsu.kokonatsu.net/overtime/) — 月給と残業時間から残業代の目安を計算。割増率や月60時間超の割増、固定残業代の超過分にも対応
+- [失業保険シミュレーター](https://amanatsu.kokonatsu.net/unemployment/) — 失業保険（基本手当）の日額・所定給付日数・受給総額の目安を計算。2026年8月改定に対応
+- [ローン返済シミュレーター](https://amanatsu.kokonatsu.net/loan/) — 借入金額・金利・期間から月々の返済額と総返済額を計算。ボーナス併用払いや借入可能額の逆算つき
+- [積立シミュレーター](https://amanatsu.kokonatsu.net/tsumitate/) — 毎月の積立額・想定利回り・期間から将来の資産額の目安を計算。目標金額からの逆算つき
+- [割引・税込計算機](https://amanatsu.kokonatsu.net/discount/) — 割引後の値段、税込・税抜の変換、ポイント還元後の実質価格、単価比較をまとめて計算
+- [ポイント還元・実質価格計算機](https://amanatsu.kokonatsu.net/point/) — 価格・還元率・クーポン・送料からポイントを円換算した実質負担額を計算し、いちばんお得な店を表示
+- [サブスク棚卸し計算機](https://amanatsu.kokonatsu.net/subscription/) — 契約中のサブスクリプションを並べて、月額・年額の合計と見直し候補を可視化
+- [電気代計算機](https://amanatsu.kokonatsu.net/electric/) — 家電の消費電力と使用時間から電気代の目安を計算。複数家電の合計にも対応
+- [会議コスト計算機](https://amanatsu.kokonatsu.net/meeting-cost/) — 参加人数・時給・時間から、会議1回あたりの人件費の目安を計算
+
+### PC・ネットワーク・ローカルLLM
+
+- [ローカルLLM VRAMぴったり診断](https://amanatsu.kokonatsu.net/vram/) — ローカルLLM（GGUFモデル）がGPUのVRAMに収まるかを、実測のモデルサイズで診断。収録159モデル
+- [ローカルLLM導入ウィザード](https://amanatsu.kokonatsu.net/wizard/) — VRAM・用途・OSに合わせて、モデル選びから導入手順（Ollama／llama.cpp）までを4ステップで案内
+- [GGUF量子化サイズ計算機](https://amanatsu.kokonatsu.net/gguf/) — パラメータ数と量子化方式から、GGUFファイルのサイズと必要VRAMの目安を概算
+- [日本語トークン数カウンタ](https://amanatsu.kokonatsu.net/token/) — 日本語の文章がLLMで何トークンになるかを概算。コンテキストへの収まり具合やAPI料金の目安も表示
+- [無料クラウド枠ナビ](https://amanatsu.kokonatsu.net/cloud/) — AWS・Google Cloud・Azure・Oracle Cloud・Cloudflareなど42サービスの永久無料枠を一覧比較
+- [IPチェッカー](https://amanatsu.kokonatsu.net/ip/) — 自分のIPアドレスと国・地域・プロバイダを表示し、VPN・Tor・プロキシ・ホスティング経由かどうかを根拠つきで判定
+- [WebRTC／DNS漏洩チェック](https://amanatsu.kokonatsu.net/leak/) — VPN接続中に本当のIPアドレスが漏れていないかを、WebRTCとDNSの情報からチェック
+- [ブラウザ情報まるわかり](https://amanatsu.kokonatsu.net/browser/) — ブラウザと端末の情報（ユーザーエージェント、OS、画面解像度、言語など）を一覧表示
+- [ドメイン調査](https://amanatsu.kokonatsu.net/domain/) — SSL証明書の有効期限、サブドメイン、インデックス状況、登録情報、Spamhaus掲載の有無などをまとめて調査
+- [DNSレコードまるわかり](https://amanatsu.kokonatsu.net/dns/) — DNSレコード（A/AAAA/MX/NS/TXT/CAA/SOA）とTTLの一覧、伝播状況の比較、SPF/DMARCの確認
+- [SSL証明書の期限リマインダー](https://amanatsu.kokonatsu.net/ssl-reminder/) — SSL証明書の有効期限を調べ、期限前に通知を受け取れるカレンダーファイル（.ics）を生成
+- [詐欺URL見分けチェッカー](https://amanatsu.kokonatsu.net/urlcheck/) — 怪しいURLから、ドメインの登録年数や紛らわしい文字など詐欺サイトの見分け材料をまとめて表示
+- [GitHubリポジトリ健全性チェッカー](https://amanatsu.kokonatsu.net/ghcheck/) — 公開リポジトリのスター数・最終更新・Issue数などから、メンテナンスの健全性を100点満点の目安スコアで判定
+- [CIDR／サブネット計算機](https://amanatsu.kokonatsu.net/cidr/) — IPv4のCIDR表記から、ネットワークアドレス、ブロードキャストアドレス、使用可能なホスト範囲とホスト数を計算
+- [ダウンロード時間計算機](https://amanatsu.kokonatsu.net/download-time/) — ファイルサイズと回線速度から、ダウンロードにかかる時間の目安を計算。必要速度の逆算つき
+- [動画容量・録画時間計算機](https://amanatsu.kokonatsu.net/video-size/) — ビットレートと録画時間から動画のファイル容量を計算。容量からの録画時間の逆算も可能
+- [モバイルバッテリー持ち時間計算機](https://amanatsu.kokonatsu.net/battery/) — バッテリー容量（mAh）と機器の消費電力（W）から、駆動時間や充電回数の目安を計算
+
+### セキュリティ・プライバシー
+
+- [パスワード生成](https://amanatsu.kokonatsu.net/password/) — 暗号学的に安全な乱数でパスワードを生成。長さ・文字種の指定や強さの目安表示つき
+- [パスワード漏洩チェック](https://amanatsu.kokonatsu.net/pwned/) — パスワードが過去の情報漏洩で流出していないかを確認。k-anonymity方式でパスワード本体は送信されません
+- [個人情報マスキング](https://amanatsu.kokonatsu.net/mask/) — 文章中のメールアドレス・電話番号・カード番号・郵便番号・IPアドレスを検出して隠す。共有前の下処理に
+- [写真のExifチェック＆消去](https://amanatsu.kokonatsu.net/exif/) — 写真のExif情報（GPS位置情報・機種・撮影日時）を表示し、メタデータを消去した画像をダウンロード
+- [ファイルハッシュチェッカー](https://amanatsu.kokonatsu.net/hash/) — ファイルのSHA-1/SHA-256/SHA-512ハッシュ値をブラウザ内で計算。ダウンロードファイルの照合に
+
+### 開発・テキスト・変換
+
+- [正規表現テスター＆生成](https://amanatsu.kokonatsu.net/regex/) — 正規表現のマッチ確認（ハイライト・グループ・置換プレビュー）と、サンプル文字列からの正規表現の自動生成
+- [JSON整形・バリデーター](https://amanatsu.kokonatsu.net/json/) — JSONの整形・圧縮・キーソート。エラー位置を行と列で表示
+- [テキスト比較ツール](https://amanatsu.kokonatsu.net/diff/) — 2つの文章を行単位で比較し、追加・削除・変更を色分け表示。単語レベルの強調や統合diffのコピーつき
+- [Markdownプレビュー](https://amanatsu.kokonatsu.net/markdown/) — MarkdownをリアルタイムでHTMLプレビューに変換。.md／.htmlでの保存も可能
+- [文字数カウンタ](https://amanatsu.kokonatsu.net/textcount/) — 文字数・行数・単語数をカウント。原稿用紙換算や、X・Threads・noteなどの文字数制限チェックつき
+- [変換ツールセット](https://amanatsu.kokonatsu.net/convert/) — Base64、URLエンコード、16進数、Unix時間の相互変換をまとめたツール
+- [URLパラメータ分解](https://amanatsu.kokonatsu.net/urlparams/) — URLのクエリパラメータを表で分解し、キーと値を編集してURLを再構築
+- [カラーコントラスト比チェッカー](https://amanatsu.kokonatsu.net/contrast/) — 文字色と背景色のコントラスト比をWCAG 2.1の基準で計算し、AA／AAAの適合を判定
+- [QRコード生成器](https://amanatsu.kokonatsu.net/qr/) — テキストやURLからQRコードを生成し、PNG／SVGでダウンロード。サイズ・誤り訂正レベル・色を選べます
+- [画像圧縮・変換](https://amanatsu.kokonatsu.net/image/) — 画像をリサイズしたり、JPEG／WebP／PNGに変換して軽くする
+
+### 生活・健康・日々の計算
+
+- [BMI計算機](https://amanatsu.kokonatsu.net/bmi/) — 身長と体重からBMIを計算し、日本肥満学会の基準で判定。基礎代謝と1日の消費カロリーの目安も表示
+- [運動消費カロリー計算機](https://amanatsu.kokonatsu.net/exercise/) — 体重・運動の種類・時間から消費カロリーの目安を計算。32種類の運動に対応し、食品への換算も可能
+- [カフェイン量チェッカー](https://amanatsu.kokonatsu.net/caffeine/) — 飲み物から1日のカフェイン摂取量を計算し、目安（400mg）と比較。就寝時に残る量の目安も表示
+- [飲酒量チェッカー](https://amanatsu.kokonatsu.net/alcohol/) — 純アルコール量と血中アルコール濃度の目安、アルコールが抜けるまでの時間を計算
+- [睡眠サイクル計算機](https://amanatsu.kokonatsu.net/sleep/) — 約90分の睡眠サイクルに合った就寝・起床時刻の候補を計算
+- [ランニングペース計算機](https://amanatsu.kokonatsu.net/pace/) — 距離とタイムから1kmあたりのペースと速度を計算。目標タイム・ペースからの逆算つき
+- [年齢計算機](https://amanatsu.kokonatsu.net/age/) — 生年月日から満年齢・干支・星座・次の誕生日までの日数や、人生の節目を計算
+- [日付計算機](https://amanatsu.kokonatsu.net/date/) — 2つの日付の間の日数や、何日後の日付、目標日までの残り日数を計算。和暦の表示つき
+- [世界時計・タイムゾーン変換](https://amanatsu.kokonatsu.net/timezone/) — 世界の都市の間で日時を変換。サマータイムは自動で考慮され、業務時間の重なりも表示
+- [単位変換ツール](https://amanatsu.kokonatsu.net/unit/) — 長さ・重さ・温度・容量・速度・面積・データ量の変換。尺・坪・畳など日本の単位にも対応
+- [燃費・ガソリン代計算機](https://amanatsu.kokonatsu.net/fuel/) — 走行距離・燃費・ガソリン単価からガソリン代を計算。給油量からの実燃費の逆算つき
+- [通勤時間チェッカー](https://amanatsu.kokonatsu.net/commute/) — 片道の通勤時間から、1日・1週間・1年・生涯の通勤時間を計算。時給換算も表示
+- [定期券お得チェッカー](https://amanatsu.kokonatsu.net/teiki/) — 定期券と都度払いの交通費を比較し、損益分岐点と月・年間の差額を計算
+- [レシピ分量スケーラー](https://amanatsu.kokonatsu.net/recipe/) — 元の人数と作りたい人数を入れるだけで、レシピの材料分量を自動で換算
+- [賞味期限・消費期限チェッカー](https://amanatsu.kokonatsu.net/expiry/) — 賞味期限・消費期限の日付と残り日数を管理。食品別の日持ちの目安つき
+- [お祝い金・香典相場チェッカー](https://amanatsu.kokonatsu.net/gift-money/) — 結婚祝い・出産祝い・香典などの金額の相場を、相手との関係から調べる。マナーつき
+- [お年玉相場チェッカー](https://amanatsu.kokonatsu.net/otoshidama/) — 相手との関係と年齢から、お年玉の金額の相場とおすすめ金額を調べる
+- [読書時間計算機](https://amanatsu.kokonatsu.net/reading/) — ページ数と読む速さから、読了までの日数と読了予定日を計算。目標日から1日分量の逆算も可能
+- [プレゼン・スピーチ時間計算機](https://amanatsu.kokonatsu.net/speech/) — 原稿の文字数から読み上げ時間を計算。目標時間からの文字数の逆算や練習タイマーつき
+- [ポモドーロタイマー](https://amanatsu.kokonatsu.net/pomodoro/) — 25分集中して5分休む、ポモドーロ・テクニックのタイマー。今日の完了数の記録つき
+- [割り勘計算機（傾斜つき）](https://amanatsu.kokonatsu.net/split/) — 合計金額から割り勘を計算。幹事だけ多めに払う傾斜や、丸め・端数の調整に対応
+- [郵便料金計算機](https://amanatsu.kokonatsu.net/postage/) — はがき・定形・定形外郵便物の料金をサイズと重さから計算。2024年10月改定の料金に対応
+- [ペット飼育費シミュレーター](https://amanatsu.kokonatsu.net/pet-cost/) — ペットを生涯飼うのにかかる飼育費の目安を、種類別の平均寿命と費用から計算
+- [無料トライアル終了リマインダー](https://amanatsu.kokonatsu.net/trial-reminder/) — 無料トライアルの終了日を登録すると、解約し忘れを防ぐ通知カレンダー（.ics）を生成
+
+---
+
+新しいツールは定期的に追加されています。この一覧は随時更新しますが、最新のツール一覧はサイト本体が正式な情報源です。
+
+🌐 **https://amanatsu.kokonatsu.net/**
