@@ -33,8 +33,8 @@
 - [年金受給額シミュレーター](https://tools.amanatsu.kokonatsu.net/pension/) — 国民年金と厚生年金の受給額の目安を計算。納付月数と平均標準報酬額、受給開始年齢から、65歳受給の年額・月額と、繰上げ・繰下げした場合の金額がわかる。2026年度の金額にもとづく概算で、受給開始年齢ごとの早見表つき
 - [ローン返済シミュレーター](https://tools.amanatsu.kokonatsu.net/loan/) — 借入金額・金利・期間から月々の返済額と総返済額を計算。ボーナス併用払いや借入可能額の逆算つき
 - [積立シミュレーター](https://tools.amanatsu.kokonatsu.net/tsumitate/) — 毎月の積立額・想定利回り・期間から将来の資産額の目安を計算。目標金額からの逆算つき
-- [割引・税込計算機](https://tools.amanatsu.kokonatsu.net/discount/)
-- [消費税計算機（軽減税率対応）](https://tools.amanatsu.kokonatsu.net/consumption-tax/) — 税込価格と税抜価格の変換と、レシートの合計を税率別に計算。標準税率10%と軽減税率8%に対応し、端数処理も選べます。インボイスで必要な税率ごとの内訳表示と税込価格の早見表つき — 割引後の値段、税込・税抜の変換、ポイント還元後の実質価格、単価比較をまとめて計算
+- [割引・税込計算機](https://tools.amanatsu.kokonatsu.net/discount/) — 割引後の値段、税込・税抜の変換、ポイント還元後の実質価格、単価比較をまとめて計算
+- [消費税計算機（軽減税率対応）](https://tools.amanatsu.kokonatsu.net/consumption-tax/) — 税込価格と税抜価格の変換と、レシートの合計を税率別に計算。標準税率10%と軽減税率8%に対応し、端数処理も選べます。インボイスで必要な税率ごとの内訳表示と税込価格の早見表つき
 - [ポイント還元・実質価格計算機](https://tools.amanatsu.kokonatsu.net/point/) — 価格・還元率・クーポン・送料からポイントを円換算した実質負担額を計算し、いちばんお得な店を表示
 - [サブスク棚卸し計算機](https://tools.amanatsu.kokonatsu.net/subscription/) — 契約中のサブスクリプションを並べて、月額・年額の合計と見直し候補を可視化
 - [電気代計算機](https://tools.amanatsu.kokonatsu.net/electric/) — 家電の消費電力と使用時間から電気代の目安を計算。複数家電の合計にも対応
