@@ -12,7 +12,7 @@
 
 このリポジトリは、あまなつグループの紹介とツール一覧をまとめたショーケースです（サイト本体のソースコードは別リポジトリで管理しています）。
 
-## ツール一覧（全104ツール）
+## ツール一覧（全105ツール）
 
 ### 税金・お金
 
@@ -60,6 +60,7 @@
 - [消費税計算機（軽減税率対応）](https://tools.amanatsu.kokonatsu.net/consumption-tax/) — 税込価格と税抜価格の変換と、レシートの合計を税率別に計算。標準税率10%と軽減税率8%に対応し、端数処理も選べます。インボイスで必要な税率ごとの内訳表示と税込価格の早見表つき
 - [ポイント還元・実質価格計算機](https://tools.amanatsu.kokonatsu.net/point/) — 価格・還元率・クーポン・送料からポイントを円換算した実質負担額を計算し、いちばんお得な店を表示
 - [サブスク棚卸し計算機](https://tools.amanatsu.kokonatsu.net/subscription/) — 契約中のサブスクリプションを並べて、月額・年額の合計と見直し候補を可視化
+- [スマホ料金シミュレーター](https://tools.amanatsu.kokonatsu.net/mobile-plan/) — 月間データ使用量と通話のしかたから、楽天モバイル・ahamo・LINEMO・povo・UQモバイル・ワイモバイルの料金を比べて最安プランを表示
 - [電気代計算機](https://tools.amanatsu.kokonatsu.net/electric/) — 家電の消費電力と使用時間から電気代の目安を計算。複数家電の合計にも対応
 - [会議コスト計算機](https://tools.amanatsu.kokonatsu.net/meeting-cost/) — 参加人数・時給・時間から、会議1回あたりの人件費の目安を計算
 
