@@ -12,7 +12,7 @@
 
 このリポジトリは、あまなつグループの紹介とツール一覧をまとめたショーケースです（サイト本体のソースコードは別リポジトリで管理しています）。
 
-## ツール一覧（全270ツール）
+## ツール一覧（全271ツール）
 
 ### 税金・お金
 
@@ -121,6 +121,7 @@
 - [QRコード生成器](https://tools.amanatsu.tsunasora.com/qr/) — テキストやURLからQRコードを生成し、PNG／SVGでダウンロード。サイズ・誤り訂正レベル・色を選べます
 - [画像圧縮・変換](https://tools.amanatsu.tsunasora.com/image/) — 画像をリサイズしたり、JPEG／WebP／PNGに変換して軽くする
 - [PDF結合・分割](https://tools.amanatsu.tsunasora.com/pdf-merge-split/) — 複数のPDFを1つに結合、必要なページだけを抽出、1ページごとに分割。プレビューでページを確認しながら指定でき、処理はすべてブラウザ内で完結しPDFは外部に送信されません（合計100MBまで、パスワード保護PDFは不可）
+- [HEIC→JPG変換](https://tools.amanatsu.tsunasora.com/heic-to-jpg/) — iPhoneで撮ったHEIC写真をJPG（またはPNG）に変換。最大20件までまとめて変換でき、プレビューを確認してからダウンロード。処理はすべてブラウザ内で完結し、写真は外部に送信されません
 
 ### 生活・健康・日々の計算
 
